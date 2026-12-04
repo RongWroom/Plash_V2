@@ -1,0 +1,11 @@
+{
+  "name": "Phlash! — Agentic Creative Concierge",
+  "description": "An AI-powered concierge that automates the discovery, vetting, and initial outreach for hiring photographers based on your unique aesthetic vibe.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
